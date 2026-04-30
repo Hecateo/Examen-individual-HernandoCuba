@@ -5,3 +5,10 @@ E:\clasesProgramacion\ExamenPromedio\obj\Debug\ExamenPromedio.csproj.AssemblyRef
 E:\clasesProgramacion\ExamenPromedio\obj\Debug\ExamenPromedio.csproj.CoreCompileInputs.cache
 E:\clasesProgramacion\ExamenPromedio\obj\Debug\ExamenPromedio.exe
 E:\clasesProgramacion\ExamenPromedio\obj\Debug\ExamenPromedio.pdb
+E:\ExamenPromedio\bin\Debug\ExamenPromedio.exe.config
+E:\ExamenPromedio\bin\Debug\ExamenPromedio.exe
+E:\ExamenPromedio\bin\Debug\ExamenPromedio.pdb
+E:\ExamenPromedio\obj\Debug\ExamenPromedio.csproj.AssemblyReference.cache
+E:\ExamenPromedio\obj\Debug\ExamenPromedio.csproj.CoreCompileInputs.cache
+E:\ExamenPromedio\obj\Debug\ExamenPromedio.exe
+E:\ExamenPromedio\obj\Debug\ExamenPromedio.pdb

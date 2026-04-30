@@ -1,17 +1,20 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Linq;
+using System.Net.Http.Headers;
 using System.Text;
 using System.Threading.Tasks;
+using System.Xml.Linq;
 
 namespace ExamenPromedio
 {
     internal class Game
     {
-        protected string playername;
-        protected int lifePlayer=3;
-        protected bool TheGameIsOver = true;
-        protected int option;
+        public string playername;
+        public string nameO;
+        public int lifePlayer;
+        public bool TheGameIsOver = true;
+        public int option;
 
         public void execute()
         {
@@ -20,50 +23,84 @@ namespace ExamenPromedio
 
         private void runGame()
         {
-            while (TheGameIsOver == true)
-            {
-                Console.WriteLine("Introdusca su nombre:");
-                playername = Console.ReadLine();
-                Console.WriteLine($"Su nombre es {playername} y su cantidad de vida es {lifePlayer}");
+            //while (TheGameIsOver == true)
+            //{
+                Situations game = new Situations();
+                game.runS();
 
-
-                firstsituation situation1 = new firstsituation();
-                situation1.playername = playername;
-                situation1.lifePlayer = lifePlayer;
-                situation1.TheGameIsOver= TheGameIsOver;
-                situation1.runSituation1();
-                lifePlayer = situation1.lifePlayer;
-
-
-                if (TheGameIsOver == true)
-                {
-                    secondsituation situation2 = new secondsituation();
-                    
-                    situation2.playername = playername;
-                    situation2.lifePlayer = lifePlayer;
-                    situation2.TheGameIsOver = TheGameIsOver;
-                    situation2.runSituation2();
-                    lifePlayer = situation2.lifePlayer;
-
-                }
-                if( TheGameIsOver == true)
-                {
-                    thirdSituation situation3 = new thirdSituation();
-                    situation3.playername = playername;
-                    situation3.lifePlayer = lifePlayer;
-                    situation3.TheGameIsOver = TheGameIsOver;
-                    situation3.runSituation3();
-                    lifePlayer = situation3.lifePlayer;
-
-                }
                 if (TheGameIsOver == true)
                 {
                     finals();
                 }
-                break;
+                //break;
+            //}
+        }
+
+        public void run()
+        {
+            Console.WriteLine("Introdusca su nombre:");
+            playername = Console.ReadLine();
+            nameO = playername;
+            lifePlayer = 3;
+            Console.WriteLine($"Su nombre es {nameO} y su cantidad de vida es {lifePlayer}");
+            firstsituation situation1 = new firstsituation();
+
+            situation1.runSituation1(playername);
+            lifePlayer = situation1.lifePlayer;
+            playername = situation1.playername;
+            if (lifePlayer == 0)
+            {
+                retry();
+            }
+        }
+        public void run2()
+        {
+
+            secondsituation situation2 = new secondsituation();
+            situation2.lifePlayer = lifePlayer;
+            situation2.runSituation2(nameO);
+            lifePlayer = situation2.lifePlayer;
+            playername = situation2.playername;
+            if (lifePlayer == 0)
+            {
+                retry();
             }
 
         }
+        public void run3()
+        {
+            thirdSituation situation3 = new thirdSituation();
+            situation3.lifePlayer = lifePlayer;
+            situation3.runSituation3(nameO);
+            lifePlayer = situation3.lifePlayer;
+            playername = situation3.playername;
+            finals();
+            if (lifePlayer == 0)
+            {
+                retry();
+            }
+        }
+
+        private void retry()
+        {
+            Console.WriteLine("quieres volver a reintentarlo?");
+            Console.WriteLine("1.si");
+            Console.WriteLine("2.no");
+            option = int.Parse(Console.ReadLine());
+            if (option == 1)
+            {
+                TheGameIsOver = true;
+                lifePlayer = 3;
+                runGame();
+            }
+            else
+            {
+                TheGameIsOver = false;
+
+            }
+
+        }
+
         public void finals()
         {
             if (lifePlayer == 3)

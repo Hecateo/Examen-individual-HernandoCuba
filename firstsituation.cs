@@ -10,28 +10,30 @@ namespace ExamenPromedio
 {
     internal class firstsituation : Game
     {
-        public void runSituation1()
-        {   
+        public void runSituation1(string name)
+        {
+            lifePlayer = 3;
             while (TheGameIsOver)
             {
-                Console.WriteLine($"{playername} despiertas en un pueblo siendo atacado por unos bandidos en la noche");
+                Console.WriteLine($"{name} despiertas en un pueblo siendo atacado por unos bandidos en la noche");
                 Console.WriteLine("sales de tu casa para escapar pero se te presentan 2 opciones");
                 Console.WriteLine("1.pasar corriendo entre los soldados enemigos");
                 Console.WriteLine("2.pasar de manera sigilosa entre los soldados");
                 option = int.Parse(Console.ReadLine());
                 if (option == 1)
                 {
-                    Console.WriteLine($"Intentas pasar pero te haces un rasguño con la lanza afilada del enemigo y regresas corriendo a tu casa(pierdes 1 vida te quedan {lifePlayer-1}");
+                    Console.WriteLine($"Intentas pasar pero te haces un rasguño con la lanza afilada del enemigo y regresas corriendo a tu casa(pierdes 1 vida te quedan {lifePlayer - 1}");
                     lifePlayer--;
                     if (lifePlayer == 0)
                     {
                         Console.WriteLine("por todas las heridas que tienes has muerto");
-                        retry();
+                        break;
+                        //retry();
                     }
                 }
                 else
                 {
-                    Console.WriteLine("Logras pasar de manera sigilosa sin sufrir daños");
+                    Console.WriteLine("Logras pasar de manera sigilosa sin alertar a los enemigos");
                     break;
                 }
             }

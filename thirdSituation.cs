@@ -8,11 +8,11 @@ namespace ExamenPromedio
 {
     internal class thirdSituation:Game
     {
-        public void runSituation3()
+        public void runSituation3(string name)
         {
             while (TheGameIsOver==true)
             {
-                Console.WriteLine($"{playername} estas apunto de salir ya ves la puerto, pero derrepente ves a una flecha dirigiendose hacia ti");
+                Console.WriteLine($"{name} estas apunto de salir ya ves la puerto, pero derrepente ves a una flecha dirigiendose hacia ti");
                 Console.WriteLine("1.agarras a la persona de tu izquierda y haces que reciba esa flecha por ti");
                 Console.WriteLine("2.recibes la flecha");
                 option = int.Parse(Console.ReadLine());
@@ -28,7 +28,8 @@ namespace ExamenPromedio
                     if (lifePlayer == 0)
                     {
                         Console.WriteLine("por todas las heridas que tienes has muerto");
-                        retry();
+                        break;
+                        //retry();
                     }
                 }
             }

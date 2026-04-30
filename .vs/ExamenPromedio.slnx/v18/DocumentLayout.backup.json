@@ -1,26 +1,30 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "E:\\clasesProgramacion\\ExamenPromedio\\",
+  "WorkspaceRootPath": "E:\\ExamenPromedio\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{E2663E53-6942-4D40-B78D-9BE85CEBE0A7}|ExamenPromedio.csproj|e:\\clasesprogramacion\\examenpromedio\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E2663E53-6942-4D40-B78D-9BE85CEBE0A7}|ExamenPromedio.csproj|solutionrelative:game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E2663E53-6942-4D40-B78D-9BE85CEBE0A7}|ExamenPromedio.csproj|E:\\ExamenPromedio\\secondsituation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2663E53-6942-4D40-B78D-9BE85CEBE0A7}|ExamenPromedio.csproj|solutionrelative:secondsituation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E2663E53-6942-4D40-B78D-9BE85CEBE0A7}|ExamenPromedio.csproj|e:\\clasesprogramacion\\examenpromedio\\thirdsituation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{E2663E53-6942-4D40-B78D-9BE85CEBE0A7}|ExamenPromedio.csproj|E:\\ExamenPromedio\\thirdsituation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E2663E53-6942-4D40-B78D-9BE85CEBE0A7}|ExamenPromedio.csproj|solutionrelative:thirdsituation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E2663E53-6942-4D40-B78D-9BE85CEBE0A7}|ExamenPromedio.csproj|e:\\clasesprogramacion\\examenpromedio\\firstsituation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{E2663E53-6942-4D40-B78D-9BE85CEBE0A7}|ExamenPromedio.csproj|e:\\examenpromedio\\firstsituation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E2663E53-6942-4D40-B78D-9BE85CEBE0A7}|ExamenPromedio.csproj|solutionrelative:firstsituation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E2663E53-6942-4D40-B78D-9BE85CEBE0A7}|ExamenPromedio.csproj|e:\\clasesprogramacion\\examenpromedio\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E2663E53-6942-4D40-B78D-9BE85CEBE0A7}|ExamenPromedio.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E2663E53-6942-4D40-B78D-9BE85CEBE0A7}|ExamenPromedio.csproj|E:\\ExamenPromedio\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2663E53-6942-4D40-B78D-9BE85CEBE0A7}|ExamenPromedio.csproj|solutionrelative:game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E2663E53-6942-4D40-B78D-9BE85CEBE0A7}|ExamenPromedio.csproj|e:\\clasesprogramacion\\examenpromedio\\secondsituation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E2663E53-6942-4D40-B78D-9BE85CEBE0A7}|ExamenPromedio.csproj|solutionrelative:secondsituation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E2663E53-6942-4D40-B78D-9BE85CEBE0A7}|ExamenPromedio.csproj|E:\\ExamenPromedio\\situations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2663E53-6942-4D40-B78D-9BE85CEBE0A7}|ExamenPromedio.csproj|solutionrelative:situations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2663E53-6942-4D40-B78D-9BE85CEBE0A7}|ExamenPromedio.csproj|E:\\ExamenPromedio\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2663E53-6942-4D40-B78D-9BE85CEBE0A7}|ExamenPromedio.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -30,30 +34,43 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 2,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Situations.cs",
+              "DocumentMoniker": "E:\\ExamenPromedio\\Situations.cs",
+              "RelativeDocumentMoniker": "Situations.cs",
+              "ToolTip": "E:\\ExamenPromedio\\Situations.cs",
+              "RelativeToolTip": "Situations.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwCQAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T23:52:34.58Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "thirdSituation.cs",
-              "DocumentMoniker": "E:\\clasesProgramacion\\ExamenPromedio\\thirdSituation.cs",
+              "DocumentMoniker": "E:\\ExamenPromedio\\thirdSituation.cs",
               "RelativeDocumentMoniker": "thirdSituation.cs",
-              "ToolTip": "E:\\clasesProgramacion\\ExamenPromedio\\thirdSituation.cs",
+              "ToolTip": "E:\\ExamenPromedio\\thirdSituation.cs",
               "RelativeToolTip": "thirdSituation.cs",
-              "ViewState": "AgIAAAoAAAAAAAAAAAA1wCIAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwB4AAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-27T13:12:23.865Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 0,
               "Title": "secondsituation.cs",
-              "DocumentMoniker": "E:\\clasesProgramacion\\ExamenPromedio\\secondsituation.cs",
+              "DocumentMoniker": "E:\\ExamenPromedio\\secondsituation.cs",
               "RelativeDocumentMoniker": "secondsituation.cs",
-              "ToolTip": "E:\\clasesProgramacion\\ExamenPromedio\\secondsituation.cs",
+              "ToolTip": "E:\\ExamenPromedio\\secondsituation.cs",
               "RelativeToolTip": "secondsituation.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAACAAAAARAAAAAAAAAA==",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA1wB4AAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-27T13:09:34.294Z",
               "EditorCaption": ""
@@ -62,35 +79,35 @@
               "$type": "Document",
               "DocumentIndex": 2,
               "Title": "firstsituation.cs",
-              "DocumentMoniker": "E:\\clasesProgramacion\\ExamenPromedio\\firstsituation.cs",
+              "DocumentMoniker": "E:\\ExamenPromedio\\firstsituation.cs",
               "RelativeDocumentMoniker": "firstsituation.cs",
-              "ToolTip": "E:\\clasesProgramacion\\ExamenPromedio\\firstsituation.cs",
+              "ToolTip": "E:\\ExamenPromedio\\firstsituation.cs",
               "RelativeToolTip": "firstsituation.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAwA4AAAAhAAAAAAAAAA==",
+              "ViewState": "AgIAABYAAAAAAAAAAAAgwB0AAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-27T12:58:48.651Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
               "Title": "Game.cs",
-              "DocumentMoniker": "E:\\clasesProgramacion\\ExamenPromedio\\Game.cs",
+              "DocumentMoniker": "E:\\ExamenPromedio\\Game.cs",
               "RelativeDocumentMoniker": "Game.cs",
-              "ToolTip": "E:\\clasesProgramacion\\ExamenPromedio\\Game.cs",
+              "ToolTip": "E:\\ExamenPromedio\\Game.cs",
               "RelativeToolTip": "Game.cs",
-              "ViewState": "AgIAAB8AAAAAAAAAAAAQwDcAAAArAAAAAAAAAA==",
+              "ViewState": "AgIAACIAAAAAAAAAAAAYwDUAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-27T12:44:06.041Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 5,
               "Title": "Program.cs",
-              "DocumentMoniker": "E:\\clasesProgramacion\\ExamenPromedio\\Program.cs",
+              "DocumentMoniker": "E:\\ExamenPromedio\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "E:\\clasesProgramacion\\ExamenPromedio\\Program.cs",
+              "ToolTip": "E:\\ExamenPromedio\\Program.cs",
               "RelativeToolTip": "Program.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
