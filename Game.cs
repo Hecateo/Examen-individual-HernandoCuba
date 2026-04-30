@@ -96,6 +96,7 @@ namespace ExamenPromedio
             else
             {
                 TheGameIsOver = false;
+                Environment.Exit(0);
 
             }
 

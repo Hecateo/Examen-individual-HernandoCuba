@@ -23,7 +23,7 @@ namespace ExamenPromedio
                 }
                 else
                 {
-                    Console.WriteLine($"recibes la flecha pero por suerte no te dio en algun organo vital, logras salir de la pueblo(pierdes 1 vida tu vida actual es {lifePlayer-1})");
+                    Console.WriteLine($"recibes la flecha pero por suerte no te dio en algun organo vital(pierdes 1 vida tu vida actual es {lifePlayer-1})");
                     lifePlayer--;
                     if (lifePlayer == 0)
                     {
